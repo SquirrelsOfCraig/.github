@@ -1,6 +1,6 @@
 # SquirrelsOfCraig
 
-Systems, graphics, and AI developer tooling built in C11, C++20, and Rust.
+Systems, graphics, and AI developer tooling built in C11, C++20, and Rust. Created by [@TooMuchCraig](https://github.com/TooMuchCraig).
 
 [![Join Squirrely Discord](https://img.shields.io/badge/Discord-Join%20Squirrely-5865F2?logo=discord&logoColor=white)](https://discord.gg/BMQ5MzKrkA)
 
